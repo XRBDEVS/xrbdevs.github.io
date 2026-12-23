@@ -1,10 +1,34 @@
 <!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QRVANTA • XRBDEVS</title>
-<style>body{margin:0;background:#091324;color:#edf5ff;font:1.1rem/1.6 system-ui}main{max-width:38rem;margin:5vh auto;padding:5vw}a,small{color:#62efd3}h1{font-size:clamp(2rem,8vw,3.4rem);letter-spacing:-.04em;margin:.2em 0}p{color:#c2d4eb}</style>
-<main><small><a href="index.html">XRBDEVS</a> &nbsp; / &nbsp; QRVANTA</small><h1>QRVANTA</h1><p>Scan barcodes and build custom QR codes on Android. Design a business card, share a menu or arrange printable labels with Pro Studio.</p><p>Basic scanning and generation work offline. Preview Studio tools for free and unlock premium exports with a one-time purchase.</p><h2>Contact</h2>
-<p>For support or privacy requests, email <a href="mailto:brxmobinc@gmail.com">brxmobinc@gmail.com</a>. Please leave out passwords, private codes and payment details.</p>
-<hr><nav><a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></nav>
-<p><small>XRBDEVS · Current Google Play developer — BRXMOJ MOBDEV</small></p></main></html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QRVANTA for Android · XRBDEVS</title><meta name="description" content="Scan and create QR codes and barcodes offline. Design branded QR codes, posters and print-ready labels with QRVANTA by XRBDEVS.">
+<meta name="theme-color" content="#081322"><link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="site.css"></head><body>
+<header><div class="wrap bar"><a class="logo" href="./" aria-label="XRBDEVS home"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true"><path fill="#65f4cf" d="M1 3h9l22 26h-9zM23 3h9L21 16l-5-5z"/><path fill="#7fb4ff" d="M1 29l10-12 5 5-6 7z"/></svg>XRBDEVS</a><nav><a href="./#studio">Studio</a><a href="./#support">Support</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main>
+<section class="hero wrap">
+<div class="copy"><div class="product"><img width="48" height="48" src="assets/icon.png" alt="">QRVANTA</div>
+<h1>Scan a code.<br><em>Make it yours.</em></h1>
+<p>Scan QR codes and barcodes, create your own and turn them into business cards, posters and labels. All from your Android phone.</p>
+<div class="actions"><a class="button" href="#studio">Explore Pro Studio <span>↓</span></a><a class="more" href="#support">Get support ↗</a></div>
+<small>Free scanning and creation · No sign-up required</small></div>
+<div class="showcase"><div class="orbit"></div><div class="phone back"><img width="1080" height="2160" src="assets/01-front.png" alt="QRVANTA camera and quick creation tools"></div><div class="phone front"><img width="1080" height="2160" src="assets/04-designer.png" alt="Live QR design preview and custom templates"></div></div>
+</section>
+<section class="facts wrap"><div><b>Offline scanning</b><p>Use your camera or select an image from your gallery.</p></div><div><b>Everyday shortcuts</b><p>Share Wi-Fi, a website or your contact details with one code.</p></div><div><b>On-device history</b><p>Find saved codes quickly or turn scan history off in Settings.</p></div></section>
+<section class="wrap studio" id="studio"><div class="demo"><div class="phone "><img width="1080" height="2160" src="assets/04-designer.png" alt="QR Designer in Pro Studio"></div></div>
+<div><div class="eyebrow">PRO STUDIO</div><h2>From screen to print.</h2>
+<p>Preview all six tools for free. One purchase unlocks premium saving and exports and removes ads. No subscription.</p>
+<div class="tools"><details name="tools" data-image="04-designer" open><summary><span>01</span>QR Designer</summary><p>Choose from 20 templates, add a logo and set your colors. Export a transparent PNG or a scalable SVG.</p></details><details name="tools" data-image="05-menu" ><summary><span>02</span>Poster Maker</summary><p>Turn a link or an existing QR image into a menu, payment sign or poster with your own headline.</p></details><details name="tools" data-image="06-card" ><summary><span>03</span>Business Cards</summary><p>Share contact details with a scan. Save a single card as a PNG or print eight on one sheet.</p></details><details name="tools" data-image="07-social" ><summary><span>04</span>Social Media</summary><p>Create a square QR post for Instagram, TikTok, Facebook, YouTube or WhatsApp.</p></details><details name="tools" data-image="08-labels" ><summary><span>05</span>Print Studio</summary><p>Arrange saved codes on A4 or Letter paper. Add labels and cutting guides, then export a PDF.</p></details><details name="tools" data-image="03-hub" ><summary><span>06</span>Brand Kit</summary><p>Save your business name, logo, colors and font style on your phone and reuse them across new projects.</p></details></div>
+</div></section>
+<section class="support wrap" id="support"><div><div class="eyebrow">XRBDEVS SUPPORT</div><h2>How can we help?</h2><p>For app support or privacy requests, email our team. Please leave out passwords, private QR codes and payment details.</p></div><a class="button" href="mailto:xrbdevs@gmail.com">xrbdevs@gmail.com <span aria-hidden="true">↗</span></a></section>
+<script>
+const panels=document.querySelectorAll('details'),preview=document.querySelector('.demo img');
+panels.forEach(panel=>panel.addEventListener('toggle',()=>{
+ if(!panel.open)return;
+ panels.forEach(other=>{if(other!==panel)other.open=false});
+ preview.src='assets/'+panel.dataset.image+'.png';
+ preview.alt=panel.dataset.image==='03-hub'?'Brand Kit in the Pro Studio dashboard':panel.querySelector('summary').lastChild.textContent+' preview';
+}));
+</script></main>
+<footer><div class="wrap bar"><a class="logo" href="./" aria-label="XRBDEVS home"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true"><path fill="#65f4cf" d="M1 3h9l22 26h-9zM23 3h9L21 16l-5-5z"/><path fill="#7fb4ff" d="M1 29l10-12 5 5-6 7z"/></svg>XRBDEVS</a><nav><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="mailto:xrbdevs@gmail.com">Contact</a></nav></div></footer>
+</body></html>
